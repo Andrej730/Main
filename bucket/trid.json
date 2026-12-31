@@ -1,5 +1,5 @@
 {
-    "version": "2.48-26.12.26",
+    "version": "2.48-26.12.31",
     "description": "A utility designed to identify file types from their binary signatures.",
     "homepage": "https://www.mark0.net/soft-trid-e.html",
     "license": "Shareware",
@@ -10,7 +10,7 @@
                 "https://www.mark0.net/download/trid_win64.zip"
             ],
             "hash": [
-                "ebcce6d0e5c86ea6a9fd1c9c350c78f8c3098ead8f1fcaa1bf3a1dc1cc218fae",
+                "a99b4e4b67925ce863243bd848a8421cad499fd74ea6899a1f2411eba0402123",
                 "65d339cc3f758a9d78e41f2c418955dfcd8c4a5152682e8cc9af0f551d169a4b"
             ]
         }
