@@ -1,12 +1,12 @@
 {
-    "version": "0.13.0",
+    "version": "0.13.2",
     "description": "Markdown renderer in the terminal.",
     "homepage": "https://github.com/henriklovhaug/md-tui",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.0/md-tui-x86_64-pc-windows-msvc.zip",
-            "hash": "b43bc840e5279264f58d72c1c99c01295669ec93d65a36a5d8d274750285ed34"
+            "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.2/md-tui-x86_64-pc-windows-msvc.zip",
+            "hash": "d62a34075dac29cd915c2af1288adc25c7ccd9439854867b1204900f06b2667d"
         }
     },
     "bin": "mdt.exe",
