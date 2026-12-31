@@ -1,5 +1,5 @@
 {
-    "version": "1.2.6",
+    "version": "1.2.9",
     "description": "Terminal-native AI coding agent.",
     "homepage": "https://qoder.com/cli",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/releases/1.2.6/qodercli-windows-x64.zip",
-            "hash": "3c3ebb907e30b2fc197faeb59094f4d8fc3e5e4287208ababeaa9a233c50f3e9"
+            "url": "https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/releases/1.2.9/qodercli-windows-x64.zip",
+            "hash": "dab02be49970c53da59a3990bdee64b4c545fd68d67feae7b7f955bec2204dbe"
         },
         "arm64": {
-            "url": "https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/releases/1.2.6/qodercli-windows-arm64.zip",
-            "hash": "109e3c913136f26f4bbe00fb38f4c52aa6e40e445f4b1674f8d8b5629afd7da4"
+            "url": "https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/releases/1.2.9/qodercli-windows-arm64.zip",
+            "hash": "68681d5c43d3b37ad595ea583367fae1603e3f0ae6a9f591b6ff255d666ce38d"
         }
     },
     "env_set": {
