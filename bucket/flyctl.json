@@ -1,16 +1,16 @@
 {
-    "version": "0.5.42",
+    "version": "0.5.45",
     "description": "Command line deployment/management client for fly.io services",
     "homepage": "https://fly.io",
     "license": " Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.42/flyctl_0.5.42_Windows_x86_64.zip",
-            "hash": "64a3599dcc64ca2d3eb464c5591581390c7662bbc0e2798842f1750db182abc9"
+            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.45/flyctl_0.5.45_Windows_x86_64.zip",
+            "hash": "265d0045c2366abec6716032b5637a5b46dff1dcc9491965efc2bd50c6172ef9"
         },
         "arm64": {
-            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.42/flyctl_0.5.42_Windows_arm64.zip",
-            "hash": "c7f1ef8993a25898d0b69b91f1c30d092aeaa2c9c5783f20d9578e4138856716"
+            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.45/flyctl_0.5.45_Windows_arm64.zip",
+            "hash": "0f8251b9a0bc010dc86967ee4008d15dfa0904d39499347abfe560b032c83bcc"
         }
     },
     "bin": [
